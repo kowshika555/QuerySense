@@ -436,10 +436,8 @@ def time_query(query: str, conn_string: str) -> float:
 ## Hackathon submission notes
 
 - **Problem statement:** #5 — AI-Powered Database Query Optimizer
-- **Team:** Individual submission
+- **Team:** 2
 - **Tech stack:** Python, Streamlit, Groq API (LLaMA 3 70B), SQLite
-- **Submission deadline:** 24th May, 11:59 PM IST
-- **Demo video:** Max 3 minutes — see `VIDEO_SCRIPT.md`
 - **GitHub:** Push `query_optimizer_app.py`, `requirements_querysense.txt`, and this README
 - **Run command:** `pip install streamlit requests && streamlit run query_optimizer_app.py`
 
